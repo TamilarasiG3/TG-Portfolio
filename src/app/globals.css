@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@theme { --color-ink: #050505; --color-mist: #a3a3a3; }
+html, body { height: 100%; overflow: hidden; background: #000; color: #f5f5f5; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+.glass { background: linear-gradient(160deg, rgba(255,255,255,.07), rgba(255,255,255,.02)); border: 1px solid rgba(255,255,255,.14); backdrop-filter: blur(14px); border-radius: 1rem; }
+.btn { display:inline-flex; align-items:center; gap:.5rem; padding:.65rem 1.2rem; border-radius:999px; font-weight:600; transition: transform .2s, background .2s; }
+.btn:hover { transform: translateY(-1px); }
+.btn-primary { background: linear-gradient(180deg,#fff,#bdbdbd); color:#050505; }
+.btn-ghost { border:1px solid rgba(255,255,255,.25); }
+.touch-ui { display: none; } @media (hover: none) { .touch-ui { display: flex; } .kb-hint { display: none; }  }
+:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+.btn-icon { height: 2.5rem; min-width: 2.5rem; padding: 0 .75rem; justify-content: center; background: rgba(5,7,15,.6); backdrop-filter: blur(8px); }
